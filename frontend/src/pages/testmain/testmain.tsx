@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { ReactReader } from 'react-reader'
-
+import InputFileUpload from '../components/uploadButton'
 
 // TODO: add pdf reader 
 function Reader() {
@@ -13,7 +13,9 @@ function Reader() {
         locationChanged={(epubcfi: string) => setLocation(epubcfi)}
         title="Testing"
       />
+      <InputFileUpload/>
     </div>
+     
   )
 }
 

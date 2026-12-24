@@ -7,9 +7,10 @@ function Login(){
         register,
         handleSubmit,
         formState: { errors },
-    } = useForm();
-    const onSubmit = (data) => {
-        const userData = JSON.parse(localStorage.getItem(data.email));
+    } = useForm<{ email: string; password: string }>();
+    const onSubmit = (data: { email: string; password: string }) => {
+        const stored = localStorage.getItem(data.email);
+        const userData = stored ? JSON.parse(stored) : null;
         if (userData){
             if (userData.password === data.password){
                 console.log(userData.name + " You Are Logged In");
