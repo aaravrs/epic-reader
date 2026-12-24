@@ -1,16 +1,13 @@
 import { BrowserRouter, Routes, Route} from "react-router"
-import Home from "./pages/sign-in/home"
+import Login from "./pages/sign-in/login"
 function App() {
   
   return (
     <BrowserRouter>
-     <nav>
       <Routes>
-        <Route path="/" element={<Home />}/>
+        <Route path="/" element={<Login />}/>
         {/* New route here */}
       </Routes>
-      
-     </nav>
     </BrowserRouter>
   )
 }
