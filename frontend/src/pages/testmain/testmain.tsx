@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { ReactReader } from 'react-reader'
-import InputFileUpload from '../components/uploadButton'
+import InputFileUpload from '../../components/uploadButton'
 
 // TODO: add pdf reader 
 function Reader() {
